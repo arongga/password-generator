@@ -12,4 +12,4 @@ Password generator built in Python with customizable options.
 - Libraries: random, string
 
 ## Author
-arongga - UTU IT student
+Aron Villarnobo - UTU IT student
